@@ -1,25 +1,24 @@
 app_name = "cheque_management"
 app_title = "Cheque Management"
 app_publisher = "Finbyz Tech Pvt Ltd"
-app_description = "Cheque Management App suboneyo-finbyz"
-app_email = "ritik.patwa@finbyz.com"
-app_license = "mit"
+app_description = "Track cheque books and every cheque leaf in ERPNext, linked to Payment Entry"
+app_email = "info@finbyz.tech"
+app_license = "gpl-3.0"
 
 # Apps
 # ------------------
 
-# required_apps = []
+required_apps = ["erpnext"]
 
 # Each item in the list will be shown as an app in the apps page
-# add_to_apps_screen = [
-# 	{
-# 		"name": "cheque_management",
-# 		"logo": "/assets/cheque_management/logo.png",
-# 		"title": "Cheque Management",
-# 		"route": "/cheque_management",
-# 		"has_permission": "cheque_management.api.permission.has_app_permission"
-# 	}
-# ]
+add_to_apps_screen = [
+	{
+		"name": "cheque_management",
+		"logo": "/assets/cheque_management/images/cheque_management-logo.svg",
+		"title": "Cheque Management",
+		"route": "/desk/cheque-book-leave",
+	}
+]
 
 # Includes in <head>
 # ------------------
