@@ -1,7 +1,8 @@
 import frappe
+from frappe.utils import getdate
 
 def validate(self, method):
-    if self.payment_type == "Cheque":
+    if self.mode_of_payment == "Cheque":
         
         if not self.cheque_book_leave_ref:
             return
@@ -31,7 +32,7 @@ def validate(self, method):
         )
 
         # Date validation
-        if issue_date and self.posting_date < issue_date:
+        if issue_date and getdate(self.posting_date) < getdate(issue_date):
             frappe.throw(
                 f"Cheque cannot be used before its issue date "
                 f"({frappe.utils.formatdate(issue_date)})."

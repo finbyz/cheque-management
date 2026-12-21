@@ -3,7 +3,7 @@ app_title = "Cheque Management"
 app_publisher = "Finbyz Tech Pvt Ltd"
 app_description = "Cheque Management App suboneyo-finbyz"
 app_email = "ritik.patwa@finbyz.com"
-app_license = "mit"
+app_license = "gpl-3.0"
 
 # Apps
 # ------------------
