@@ -1,10 +1,11 @@
 [project]
 name = "cheque_management"
 authors = [
-    { name = "Finbyz Tech Pvt Ltd", email = "ritik.patwa@finbyz.com"}
+    { name = "Finbyz Tech Pvt Ltd", email = "info@finbyz.tech"}
 ]
-description = "Cheque Management App suboneyo-finbyz"
-requires-python = ">=3.10"
+description = "Track cheque books and every cheque leaf in ERPNext, linked to Payment Entry"
+requires-python = ">=3.14"
+license = {text = "GPL-3.0"}
 readme = "README.md"
 dynamic = ["version"]
 dependencies = [
@@ -21,6 +22,7 @@ build-backend = "flit_core.buildapi"
 
 [tool.bench.frappe-dependencies]
 frappe = ">=16.0.0,<17.0.0"
+erpnext = ">=16.0.0,<17.0.0"
 
 [tool.ruff]
 line-length = 110
