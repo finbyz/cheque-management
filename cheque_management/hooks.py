@@ -255,3 +255,13 @@ fixtures = [
 # List of apps whose translatable strings should be excluded from this app's translations.
 # ignore_translatable_strings_from = []
 
+
+# Apps screen tile (added Dec 2026, FinByz logo set)
+add_to_apps_screen = [
+	{
+		"name": "cheque_management",
+		"logo": "/assets/cheque_management/images/cheque_management-logo.svg",
+		"title": "Cheque Management",
+		"route": "/app",
+	}
+]
